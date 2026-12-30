@@ -1,5 +1,10 @@
 # Release Notes for Craft CMS Plugin SAML IDP
 
+## Unreleased
+
+### Fixed
+- Saving an SP provider now rejects an attribute mapping whose Craft User Property isn't offered in the list (a native property, `id`, `uid`, N/A for a template override, or a custom field in the user field layout), and names the unsupported values. A provider saved with a site that doesn't exist shows an error instead of stopping with debug output. Requires `flipboxfactory/saml-core` ^5.0.14 ([saml-sp#283](https://github.com/flipboxfactory/saml-sp/issues/283)).
+
 ## 5.0.13 2026-11-18
 
 ### Fixed
